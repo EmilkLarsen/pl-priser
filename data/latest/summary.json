@@ -3,18 +3,18 @@
  "total_rows": 232572,
  "chains": {
   "obi_pl": {
-   "products": 78930,
+   "products": 103053,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18003.4
+   "seconds": 11022.6
   },
   "castorama_pl": {
-   "products": 30652,
+   "products": 47424,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18083.0
+   "seconds": 18133.9
   }
  }
 }

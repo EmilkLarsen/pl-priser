@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "total_rows": 232672,
+ "total_rows": 232676,
  "chains": {
   "obi_pl": {
    "products": 102075,
@@ -10,11 +10,11 @@
    "seconds": 11305.0
   },
   "castorama_pl": {
-   "products": 126158,
+   "products": 126750,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18005.4
+   "seconds": 953.3
   }
  }
 }

@@ -1,13 +1,13 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "detail": {
   "castorama_pl": {
-   "rows": 129537,
+   "rows": 129554,
    "complete": false
   },
   "obi_pl": {
    "rows": 103058,
-   "complete": true
+   "complete": false
   }
  }
 }

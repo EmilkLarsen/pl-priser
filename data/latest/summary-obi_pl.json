@@ -2,11 +2,11 @@
  "date": "2026-12-02",
  "chains": {
   "obi_pl": {
-   "products": 38342,
+   "products": 77842,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18002.6
+   "seconds": 18003.5
   }
  }
 }

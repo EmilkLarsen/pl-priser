@@ -1,20 +1,20 @@
 {
- "date": "2026-12-01",
- "total_rows": 232676,
+ "date": "2026-12-02",
+ "total_rows": 233514,
  "chains": {
   "obi_pl": {
-   "products": 102075,
+   "products": 38342,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 11305.0
+   "seconds": 18002.6
   },
   "castorama_pl": {
-   "products": 126750,
+   "products": 14814,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 953.3
+   "seconds": 18008.4
   }
  }
 }

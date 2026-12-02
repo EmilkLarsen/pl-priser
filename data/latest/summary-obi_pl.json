@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "chains": {
   "obi_pl": {
-   "products": 102075,
+   "products": 38342,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 11305.0
+   "seconds": 18002.6
   }
  }
 }

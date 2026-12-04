@@ -3,18 +3,14 @@
  "total_rows": 234259,
  "chains": {
   "obi_pl": {
-   "products": 71436,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "castorama_pl": {
+   "products": 15796,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 12117.3
-  },
-  "castorama_pl": {
-   "products": 126400,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 444,
-   "seconds": 15417.1
+   "seconds": 18441.8
   }
  }
 }

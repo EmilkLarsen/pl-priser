@@ -1,16 +1,16 @@
 {
  "date": "2026-12-08",
- "total_rows": 234414,
+ "total_rows": 234546,
  "chains": {
   "obi_pl": {
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "castorama_pl": {
-   "products": 111566,
+   "products": 121915,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18136.9
+   "seconds": 18028.9
   }
  }
 }

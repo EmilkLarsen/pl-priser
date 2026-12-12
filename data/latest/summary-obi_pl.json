@@ -1,12 +1,8 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "chains": {
   "obi_pl": {
-   "products": 106520,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 5,
-   "seconds": 14144.5
+   "error": "HTTPError: HTTP Error 404: Not Found"
   }
  }
 }

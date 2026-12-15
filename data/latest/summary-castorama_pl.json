@@ -1,12 +1,12 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "chains": {
   "castorama_pl": {
-   "products": 125900,
+   "products": 14968,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 254,
-   "seconds": 9939.1
+   "expired": 0,
+   "seconds": 18039.0
   }
  }
 }

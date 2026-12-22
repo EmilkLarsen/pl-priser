@@ -6,11 +6,11 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "castorama_pl": {
-   "products": 36641,
+   "products": 49418,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18091.1
+   "seconds": 18387.4
   }
  }
 }

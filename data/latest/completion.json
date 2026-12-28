@@ -1,9 +1,9 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "detail": {
   "castorama_pl": {
    "rows": 127750,
-   "complete": true
+   "complete": false
   },
   "obi_pl": {
    "rows": 108139,

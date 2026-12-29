@@ -2,11 +2,11 @@
  "date": "2026-12-29",
  "chains": {
   "castorama_pl": {
-   "products": 45965,
+   "products": 60152,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18064.1
+   "seconds": 18145.3
   }
  }
 }
